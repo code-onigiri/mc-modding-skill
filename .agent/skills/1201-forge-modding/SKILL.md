@@ -114,9 +114,3 @@ metadata:
 | `scripts/scaffold-asset-brief.sh` | テクスチャ/プロモーションアート用Markdown brief生成 |
 | `scripts/validate-test-layout.sh` | JUnit 5 / GameTest / MockBukkit プロジェクトレイアウト検証 |
 
-## 関連スキル
-
-- **Mixin**（既存クラスの改変・拡張）→ `minecraft-mixin` スキル
-- **Resource Pack**（モデル・テクスチャ・サウンド・言語ファイル）→ `minecraft-resource-pack` スキル
-- **Datapack**（バニラデータ形式）→ `minecraft-datapack` スキル
-- **Image Generation**（テクスチャ・プロモーションアート）→ `minecraft-imagegen` スキル
